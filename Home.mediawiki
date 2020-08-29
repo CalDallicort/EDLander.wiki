@@ -1,3 +1,9 @@
 Welcome to the EDLander wiki!
 
 The [[wiring diagram]] is available.
+
+Suggested potentiometer is the Bourns PTA4553-2210CIB103‎. "-22" indicates a center detent, which is strongly recommended. "-20" part numbers do not have the detent. "PTA45" is a 45mm travel slide, which I find a good length for fine control.
+
+Circuit board is the Adafruit Trinket M0.
+
+Additional components needed are wires to connect the pot to the board and a micro-USB cable to connect to the computer.
