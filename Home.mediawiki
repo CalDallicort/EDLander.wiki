@@ -1,0 +1,3 @@
+Welcome to the EDLander wiki!
+
+The [[wiring diagram]] is available.
